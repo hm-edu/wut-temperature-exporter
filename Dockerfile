@@ -14,7 +14,7 @@ COPY . .
 RUN go build -o wut-temperature-exporter
 
 # Use a minimal image for running
-FROM alpine:latest@sha256:00bf191114badd78fb4f7e6bf660e95a73979d7c7dffe2a36b4a089ccbc017c8
+FROM alpine:latest@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 WORKDIR /app
 
